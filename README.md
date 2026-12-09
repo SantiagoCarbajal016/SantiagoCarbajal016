@@ -25,7 +25,7 @@ Software Engineering Intern at NetApp and computer engineering student at Wichit
 ### Artificial Intelligence and Hackathons
 - [INVERSE](https://github.com/SantiagoCarbajal016/inverse) — GenAI Works Open Agent Hackathon.
 - [Chocolate-Vision](https://github.com/SantiagoCarbajal016/chocolate-vision) — Chocolathon, first place in the build track; [recognition application](https://github.com/Zookerman3/AI_Chocolation) and [Case Notes dashboard](https://github.com/Zookerman3/Chocolate_Dashboard).
-- [AgentOverflow / KeeperAI](https://agent-overflow-nine.vercel.app/) — Wichita regional AI competition with Isak Smith and Han Tran.
+- [AgentOverflow / KeeperAI](https://github.com/SantiagoCarbajal016/agentoverflow) — Wichita regional AI competition with Isak Smith and Han Tran.
 
 ### Currently in Development
 - Project Volatile — trading-alert software; in development.
